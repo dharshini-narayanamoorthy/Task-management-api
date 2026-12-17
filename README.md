@@ -24,9 +24,8 @@ Successfully developed and tested a secure **Task Management API** using **Postm
 ## 📸 Screenshots
 
 ### Authentication & Create Task
+<img width="1048" height="800" alt="WhatsApp Image 2026-12-17 at 11 46 35 AM" src="https://github.com/user-attachments/assets/a1e00463-e11c-4bc8-9401-3a634f8aacce" />
 
-![Authentication & Create Task](<img width="1048" height="800" alt="WhatsApp Image 2026-12-17 at 11 46 35 AM" src="https://github.com/user-attachments/assets/3cecf813-b3c6-4858-8aa2-16bbac603380" />
-)
 
 ### Task CRUD Operations
 
